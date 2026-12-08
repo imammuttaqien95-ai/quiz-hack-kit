@@ -1,0 +1,29 @@
+name: Render QuizHack (Auto Subscribe Hack)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CJK fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 || true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Render QuizHack (HQ pro)
+        run: |
+          START=$(date +%s)
+          npx remotion render QuizHack out/kuis-hack-ep01-hitung.mp4 --concurrency=$(nproc) --crf=17 --jpeg-quality=100 --x264-preset=slow --log=info
+          echo "RENDER_SECONDS=$(( $(date +%s) - START ))" >> $GITHUB_STEP_SUMMARY
+          ls -lh out/kuis-hack-ep01-hitung.mp4 >> $GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quiz-hack-ep01-render
+          path: out/kuis-hack-ep01-hitung.mp4
+          retention-days: 7
