@@ -3,15 +3,15 @@ export type QWord = { t: string; s: number; e: number };
 export type QLine = { key: string; start: number; end: number; words: QWord[] };
 export const TOTAL_FRAMES = 798;
 export const LINES: Record<string, QLine> = {
-  l1: { key: 'l1', start: 0.05, end: 2.069, words: [{t:"Seberapa",s:0.05,e:0.47}, {t:"jago",s:0.47,e:0.85}, {t:"kamu",s:0.85,e:1.13}, {t:"berhitung?",s:1.13,e:1.77}] },
-  l2: { key: 'l2', start: 1.95, end: 5.521, words: [{t:"Berapakah",s:1.95,e:2.53}, {t:"hasil",s:2.53,e:3.01}, {t:"dari",s:3.01,e:3.23}, {t:"dua",s:3.23,e:3.492}, {t:"belas",s:3.492,e:3.93}, {t:"dikali",s:3.93,e:4.89}, {t:"lima?",s:4.89,e:5.23}] },
-  l3: { key: 'l3', start: 5.7, end: 8.739, words: [{t:"Apakah",s:5.7,e:6.16}, {t:"enam",s:6.16,e:6.444}, {t:"puluh,",s:6.444,e:6.8}, {t:"atau",s:6.8,e:7.38}, {t:"lima",s:7.38,e:7.632}, {t:"puluh",s:7.632,e:7.948}, {t:"lima?",s:7.948,e:8.2}] },
-  l4a: { key: 'l4a', start: 8.95, end: 9.933, words: [{t:"Jangan",s:8.95,e:9.23}, {t:"buru-buru!",s:9.23,e:9.71}] },
-  l4b: { key: 'l4b', start: 10.32, end: 12.882, words: [{t:"3!",s:10.32,e:10.84}, {t:"2!",s:11.16,e:11.8}, {t:"1!",s:12.1,e:12.68}] },
-  l5: { key: 'l5', start: 13, end: 15.523, words: [{t:"Kalau",s:13,e:13.28}, {t:"pilihanmu",s:13.28,e:13.72}, {t:"A,",s:13.72,e:14.04}, {t:"tekan",s:14.44,e:14.88}, {t:"LIKE!",s:14.88,e:15.38}] },
-  l6: { key: 'l6', start: 15.55, end: 18.37, words: [{t:"Kalau",s:15.55,e:15.81}, {t:"pilihanmu",s:15.81,e:16.35}, {t:"B,",s:16.35,e:16.97}, {t:"tekan",s:17.03,e:17.57}, {t:"SUBSCRIBE!",s:17.57,e:17.95}] },
-  l7: { key: 'l7', start: 18.35, end: 23.073, words: [{t:"Jadi,",s:18.35,e:18.85}, {t:"mana",s:18.85,e:19.41}, {t:"pilihanmu?",s:19.41,e:20.07}, {t:"A",s:20.43,e:20.83}, {t:"atau",s:20.83,e:21.65}, {t:"B?",s:21.65,e:22.69}] },
-  l8: { key: 'l8', start: 23.55, end: 26.428, words: [{t:"Kamu",s:23.55,e:24.03}, {t:"hebat!",s:24.03,e:24.73}, {t:"Tulis",s:24.93,e:25.21}, {t:"jawabanmu",s:25.21,e:25.63}, {t:"di",s:25.63,e:25.75}, {t:"komentar,",s:25.75,e:26.13}, {t:"ya!",s:26.13,e:26.27}] },
+  l1: { key: 'l1', start: 0.05, end: 1.996, words: [{t:"Seberapa",s:0.05,e:0.61}, {t:"jago",s:0.61,e:1.11}, {t:"kamu",s:1.11,e:1.27}, {t:"berhitung?",s:1.27,e:1.71}] },
+  l2: { key: 'l2', start: 1.95, end: 5.091, words: [{t:"Berapakah",s:1.95,e:2.59}, {t:"hasil",s:2.59,e:3.01}, {t:"dari",s:3.01,e:3.17}, {t:"sembilan",s:3.17,e:3.79}, {t:"dikali",s:3.79,e:4.31}, {t:"sebelas?",s:4.31,e:4.97}] },
+  l3: { key: 'l3', start: 5.7, end: 8.786, words: [{t:"Apakah",s:5.7,e:6.08}, {t:"sembilan",s:6.08,e:6.32}, {t:"puluh",s:6.32,e:6.47}, {t:"delapan,",s:6.47,e:6.68}, {t:"atau",s:6.68,e:7.46}, {t:"sembilan",s:7.46,e:7.772}, {t:"puluh",s:7.772,e:7.968}, {t:"sembilan?",s:7.968,e:8.28}] },
+  l4a: { key: 'l4a', start: 8.95, end: 10.072, words: [{t:"Jangan",s:8.95,e:9.25}, {t:"buru-buru!",s:9.25,e:9.81}] },
+  l4b: { key: 'l4b', start: 10.32, end: 12.446, words: [{t:"3!",s:10.32,e:10.74}, {t:"2!",s:11,e:11.54}, {t:"1!",s:11.86,e:12.3}] },
+  l5: { key: 'l5', start: 13, end: 15.366, words: [{t:"Kalau",s:13,e:13.22}, {t:"pilihanmu",s:13.22,e:13.6}, {t:"A,",s:13.6,e:14}, {t:"tekan",s:14.28,e:14.62}, {t:"LIKE!",s:14.62,e:15}] },
+  l6: { key: 'l6', start: 15.55, end: 17.656, words: [{t:"Kalau",s:15.55,e:15.73}, {t:"pilihanmu",s:15.73,e:16.11}, {t:"B,",s:16.11,e:16.43}, {t:"tekan",s:16.61,e:17.03}, {t:"SUBSCRIBE!",s:17.03,e:17.33}] },
+  l7: { key: 'l7', start: 18.35, end: 21.942, words: [{t:"Jadi,",s:18.35,e:18.79}, {t:"mana",s:19.07,e:19.39}, {t:"pilihanmu?",s:19.39,e:19.91}, {t:"A",s:19.91,e:20.13}, {t:"atau",s:20.53,e:20.83}, {t:"B?",s:20.83,e:21.31}] },
+  l8: { key: 'l8', start: 23.55, end: 26.408, words: [{t:"Kamu",s:23.55,e:23.99}, {t:"hebat!",s:23.99,e:24.65}, {t:"Tulis",s:24.81,e:25.11}, {t:"jawabanmu",s:25.11,e:25.57}, {t:"di",s:25.57,e:25.69}, {t:"komentar,",s:25.69,e:26.09}, {t:"ya!",s:26.09,e:26.23}] },
 };
 export const BEATS: Record<string, [number, number]> = {
   hook: [0, 58],
