@@ -1,4 +1,4 @@
-name: Render QuizHack Ep03 (Auto Subscribe Hack - Hitungan)
+name: Render QuizHack Ep04 (Auto Subscribe Hack - Hitungan)
 
 on:
   workflow_dispatch:
@@ -19,11 +19,11 @@ jobs:
       - name: Render QuizHack (HQ pro)
         run: |
           START=$(date +%s)
-          npx remotion render QuizHack out/kuis-hack-ep03-hitung.mp4 --concurrency=$(nproc) --crf=17 --jpeg-quality=100 --x264-preset=slow --log=info
+          npx remotion render QuizHack out/kuis-hack-ep04-hitung.mp4 --concurrency=$(nproc) --crf=17 --jpeg-quality=100 --x264-preset=slow --log=info
           echo "RENDER_SECONDS=$(( $(date +%s) - START ))" >> $GITHUB_STEP_SUMMARY
-          ls -lh out/kuis-hack-ep03-hitung.mp4 >> $GITHUB_STEP_SUMMARY
+          ls -lh out/kuis-hack-ep04-hitung.mp4 >> $GITHUB_STEP_SUMMARY
       - uses: actions/upload-artifact@v4
         with:
-          name: quiz-hack-ep03-render
-          path: out/kuis-hack-ep03-hitung.mp4
+          name: quiz-hack-ep04-render
+          path: out/kuis-hack-ep04-hitung.mp4
           retention-days: 7
