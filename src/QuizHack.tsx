@@ -66,11 +66,11 @@ export const CONFIG = {
   hookMid: "Jago Kamu",
   hookKeyword: "BERHITUNG?",
   questionLine1: "Hasil dari",
-  questionText: "9 × 11 = ?",
+  questionText: "25 × 4 = ?",
   qWord1: 1,
   qWord2: 3,
-  optionA: "98",
-  optionB: "99",
+  optionA: "96",
+  optionB: "100",
 };
 
 // ---------- util ----------
