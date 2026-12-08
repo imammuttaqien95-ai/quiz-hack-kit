@@ -1,0 +1,7 @@
+node_modules/
+out/
+.venv/
+episodes/
+*.log
+gemtts-cooldown.json
+.env
