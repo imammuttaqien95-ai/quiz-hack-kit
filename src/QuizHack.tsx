@@ -66,7 +66,7 @@ export const CONFIG = {
   hookMid: "Jago Kamu",
   hookKeyword: "BERHITUNG?",
   questionLine1: "Hasil dari",
-  questionText: "6 × 9 = ?",
+  questionText: "7 × 8 = ?",
   qWord1: 1,
   qWord2: 3,
   optionA: "54",
